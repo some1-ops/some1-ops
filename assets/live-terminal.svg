@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Animated terminal showing whoami, SONNEV systems, and ZREA benchmarks">
+  <style>
+    .slide { opacity: 0; animation: show 12s infinite; }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 4s; }
+    .s3 { animation-delay: 8s; }
+    @keyframes show {
+      0%, 3% { opacity: 0; }
+      6%, 30% { opacity: 1; }
+      33%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .slide { animation: none; opacity: 0; }
+      .s1 { opacity: 1; }
+    }
+  </style>
+
+  <rect width="960" height="320" rx="18" fill="#0A0A0A" stroke="rgba(255,255,255,0.12)"/>
+  <rect width="960" height="38" rx="18" fill="#181818"/>
+  <rect y="20" width="960" height="18" fill="#181818"/>
+  <line x1="0" y1="38" x2="960" y2="38" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="24" cy="19" r="5" fill="#5F636E"/>
+  <circle cx="42" cy="19" r="5" fill="#5F636E"/>
+  <circle cx="60" cy="19" r="5" fill="#5F636E"/>
+  <text x="86" y="23" fill="#A3A6AE" font-family="ui-monospace, Menlo, monospace" font-size="12">some1-ops@sonnev ~ (zero-hype mode)</text>
+
+  <!-- Frame 1: whoami -->
+  <g class="slide s1" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="28" y="74" fill="#F9EAD6">$ whoami --verbose --no-linkedin-cringe</text>
+    <text x="28" y="106" fill="#7FC8A0">name      : alexander (@some1-ops)</text>
+    <text x="28" y="132" fill="#F5F1EA">age       : 18 (yes, really — no, my dad doesn't own a VC fund)</text>
+    <text x="28" y="158" fill="#F5F1EA">role      : co-founder @ SONNEV (sonnev.com)</text>
+    <text x="28" y="184" fill="#A3A6AE">origin    : Nigeria -&gt; shipping infrastructure worldwide</text>
+    <text x="28" y="210" fill="#B39C89">allergy   : 3.35 MB MCP catalogs, prompt-only "security", &amp; vaporware</text>
+    <text x="28" y="246" fill="#828692"># If it doesn't pass typecheck, tests, and a real build, it doesn't exist.</text>
+  </g>
+
+  <!-- Frame 2: sonnev status -->
+  <g class="slide s2" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="28" y="74" fill="#F9EAD6">$ sonnev status --shipped</text>
+    <text x="28" y="106" fill="#7FC8A0">[LIVE] ZREA            zrea.sonnev.com            5-tool MCP (2,154 B) · MIT OSS</text>
+    <text x="28" y="132" fill="#7FC8A0">[LIVE] Nodal           nodal.sonnev.com           1,663+ verified skills &amp; MCPs</text>
+    <text x="28" y="158" fill="#7FC8A0">[LIVE] Gate            gate.sonnev.com            deterministic AI agent policy + receipts</text>
+    <text x="28" y="184" fill="#F9EAD6">[BETA] Ghostwriter     ghostwriter.sonnev.com     high-stakes comms &amp; negotiation</text>
+    <text x="28" y="210" fill="#F9EAD6">[BETA] Messiah         messiah.sonnev.com         Telegram AI assistant w/ approval barrier</text>
+    <text x="28" y="236" fill="#A3A6AE">[LIVE] ScaleWithMotion scalewithmotion.sonnev.com retention video studio &amp; automation</text>
+    <text x="28" y="262" fill="#828692">[DEV ] Campwork        campwork.site              university freelance escrow marketplace</text>
+  </g>
+
+  <!-- Frame 3: zrea flex -->
+  <g class="slide s3" font-family="ui-monospace, Menlo, monospace" font-size="13">
+    <text x="28" y="74" fill="#F9EAD6">$ npx @sonnevhq/zrea doctor</text>
+    <text x="28" y="108" fill="#A3A6AE">MCP Footprint : 5 tools, 2,154 bytes (vs ~3.35 MB 200-tool bloat)</text>
+    <text x="28" y="134" fill="#A3A6AE">SKILL.md Size : 4,179 bytes (&lt;= 6 KB universal skill)</text>
+    <text x="28" y="160" fill="#7FC8A0">SQLite Cache  : 5.35 ms Electron .asar probe · 3.29 ms IPC map query</text>
+    <text x="28" y="186" fill="#7FC8A0">Redaction     : JWTs, API keys, cookies &amp; PII scrubbed locally by default</text>
+    <text x="28" y="212" fill="#7FC8A0">Clean-Room    : OpenAPI 3.1 + Zod + 127.0.0.1 mock + 5/5 (100%) parity</text>
+    <text x="28" y="250" fill="#F9EAD6"># Sponsors &amp; angels: I ship faster on espresso than most Series A teams.</text>
+  </g>
+
+  <text x="28" y="302" fill="#5F636E" font-family="ui-monospace, Menlo, monospace" font-size="11">github.com/SonnevCo · npmjs.com/org/sonnevhq · contact.sonnev.com</text>
+</svg>
