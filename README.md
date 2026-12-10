@@ -21,7 +21,7 @@
 
 ### Yo. I'm Alexander.
 
-I'm **18**, building out of **Nigeria** and shipping globally as co-founder of **[SONNEV](https://sonnev.com)**.
+I'm **18**, building globally as co-founder of **[SONNEV](https://sonnev.com)**.
 
 Most people my age are either tweaking their Neovim config for the 47th time or writing LinkedIn threads about how they're *"humbled to announce"* a todo app. Meanwhile, I got slightly too annoyed at bloated AI tooling, sketchy autonomous agents with production API keys, and slow developer workflows—so I started building the infrastructure I actually wanted to exist.
 
@@ -68,7 +68,7 @@ Design DNA  : Obsidian Glass — pure #000000, warm #F5F1EA, hairline rims, zero
 
 ### Backing / Funding / Sponsors (Zero Desperation, Full Transparency)
 
-Look—I'm 18, self-funded, shipping real developer infrastructure and open-source tools out of Nigeria, and co-founding **[SONNEV](https://sonnev.com)** with a chip on my shoulder and an alarming amount of commits.
+Look—I'm 18, self-funded, shipping real developer infrastructure and open-source tools globally, and co-founding **[SONNEV](https://sonnev.com)** with a chip on my shoulder and an alarming amount of commits.
 
 I'm not begging for coffee money and I don't need a 14-call *"synergy alignment"* loop. **But if you're an angel investor, pre-seed fund, devtool grant program, or open-source sponsor** who likes backing young engineers who ship deterministic agent infrastructure, lean MCP protocols, and live products before most people finish their second tutorial—we should probably talk.
 

@@ -30,7 +30,7 @@
     <text x="28" y="106" fill="#7FC8A0">name      : alexander (@some1-ops)</text>
     <text x="28" y="132" fill="#F5F1EA">age       : 18 (yes, really — no, my dad doesn't own a VC fund)</text>
     <text x="28" y="158" fill="#F5F1EA">role      : co-founder @ SONNEV (sonnev.com)</text>
-    <text x="28" y="184" fill="#A3A6AE">origin    : Nigeria -&gt; shipping infrastructure worldwide</text>
+    <text x="28" y="184" fill="#A3A6AE">origin    : global remote -&gt; shipping infrastructure worldwide</text>
     <text x="28" y="210" fill="#B39C89">allergy   : 3.35 MB MCP catalogs, prompt-only "security", &amp; vaporware</text>
     <text x="28" y="246" fill="#828692"># If it doesn't pass typecheck, tests, and a real build, it doesn't exist.</text>
   </g>
